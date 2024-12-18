@@ -5,7 +5,7 @@
 ***
 
 ## Main Purpose
-   To show You how Software Developing Life Cycle will look like
+* To show You how Software Developing Life Cycle will look like
 
 ***
 
